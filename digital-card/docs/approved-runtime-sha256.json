@@ -1,0 +1,106 @@
+[
+  {
+    "path": "app/card/[employee]/contact.vcf/route.ts",
+    "sha256": "47f241057c8ec3cbba443ec7a1827c99bd887fec3fc00898cb3c9f1f656800b1"
+  },
+  {
+    "path": "app/card/[employee]/page.tsx",
+    "sha256": "61547c152bb85e94643f8c6094f22b6efb2e9af34f6afed12d331f840a702925"
+  },
+  {
+    "path": "app/card/card-actions.tsx",
+    "sha256": "889842cb298effab135de103c781c8a02b58929057b8d12c5a172168ba074ae6"
+  },
+  {
+    "path": "app/card/card-depth.tsx",
+    "sha256": "c3ffa7d94cee3f9b960382d320056728b0f34457e451e3974675611a08f919b3"
+  },
+  {
+    "path": "app/card/card.css",
+    "sha256": "a6a07b4105c10560b7484794db822d448ee5d9faa7575f9f34054598e613c79b"
+  },
+  {
+    "path": "app/card/email-refinement.css",
+    "sha256": "76d71cf9c213bd1cf0496c4c91e624c7e29d412283160893f97506c760643331"
+  },
+  {
+    "path": "app/card/email-sheet.tsx",
+    "sha256": "6d8882e2cd99f5ec6684fc6045f707034fc250b4a68b373d6b7e6c4446ad5e0c"
+  },
+  {
+    "path": "app/card/icons.tsx",
+    "sha256": "a275604743e91d31264d079d5f0f7bce61980f636dae4601298d70e87ab3a0e7"
+  },
+  {
+    "path": "app/card/viewport-refinement.css",
+    "sha256": "411b7585062b7efdebc13a9a71137837cf9dc0f4351dbc300657efc1bc7e233f"
+  },
+  {
+    "path": "app/globals.css",
+    "sha256": "16cddd7e008063df671ec4c89f9ae5cb7734e0a2ed54f6ec2fbed3860c40c3fb"
+  },
+  {
+    "path": "app/icon.svg",
+    "sha256": "a015eed8d06f3643d97cb76cdaf14175281e3c9364b5e55f575cd3c2dc317306"
+  },
+  {
+    "path": "app/layout.tsx",
+    "sha256": "7f2df4a168317b03183b9fe6257e751ce1fddbc769e1a8c3dac7520c0920c0a1"
+  },
+  {
+    "path": "app/page.tsx",
+    "sha256": "1dd438a792ac9ae5db64d85774aed357d3bf913d6b87f3d7a6e25909ae1f32ae"
+  },
+  {
+    "path": "lib/cards.ts",
+    "sha256": "dfcbecace7f3c33d65f6e59f18fbc64ddd3b5039440ecf5768a6028c30b3bb02"
+  },
+  {
+    "path": "public/card-assets/brass-corner.svg",
+    "sha256": "acb050d11f6105bf4af1e92d932cf713732e41b99ad6ecbee773277017e54aaa"
+  },
+  {
+    "path": "public/card-assets/ivory-marble.webp",
+    "sha256": "8b50828e1121956a82986e21d63515fe0cc759e231fdbb763a5090f5792eb76e"
+  },
+  {
+    "path": "public/card-assets/LibreCaslonDisplay-Regular.ttf",
+    "sha256": "2340c497181e9446fcbb235e1c3780558dc62879ffe0ef47906d3f7f35cf5f35"
+  },
+  {
+    "path": "public/card-assets/marble.svg",
+    "sha256": "56ae3b1b66a5d1c661b7a416991563795fe6b62a5f907a5def72287c28e3b47b"
+  },
+  {
+    "path": "public/card-assets/OFL.txt",
+    "sha256": "78c9f56e0d8a7ad7b9d26842a8eae728337a8671d8ddc6e889fa10645935dc7b"
+  },
+  {
+    "path": "public/card-assets/pearl-studio.webp",
+    "sha256": "4096b1e429e4d16d03225d4cfccb9186ecf190234739e597da96a0aad25b3158"
+  },
+  {
+    "path": "public/card-assets/poc-contact-photo.jpg",
+    "sha256": "53b7ab48a5097f1f0c49ea16b9e6cdce513322e31bbbbc2bd9af44c8b5f04d76"
+  },
+  {
+    "path": "public/card-assets/poc-logo-original.png",
+    "sha256": "810c08589427b20075dabb450a6b11125a4b25fa642d521fa44c03410c072485"
+  },
+  {
+    "path": "public/card-assets/poc-social-card.png",
+    "sha256": "e46d4dd613f1961dda21365d665941acb912d743c718b8a83b002d4612102f1b"
+  },
+  {
+    "path": "public/card-assets/poc-wordmark-640.webp",
+    "sha256": "468f06af526a653d173fff90449b7d3dbde2eba93d52ddc00d1a5c4f87808aca"
+  },
+  {
+    "path": "public/card-assets/poc-wordmark-960.webp",
+    "sha256": "4d142ea84666bfa10aaab1b59a7992eff90e7c2c4085f7bf631cc2ddb7a1a093"
+  },
+  {
+    "path": "public/card-assets/poc-wordmark.webp",
+    "sha256": "d435dc83495c27e70101aaa40f77669bcf0623f09fa7549e899f838b744d9bb7"
+  }
+]

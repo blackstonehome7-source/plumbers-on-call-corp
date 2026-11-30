@@ -1,0 +1,19 @@
+/* Keep the scene sized to the visible browser chrome without re-scaling the card.
+   Its approved internal proportions continue to use the small viewport. */
+@media (max-width: 579px) and (hover: none) and (pointer: coarse) {
+  @supports (height: 100dvh) {
+    .poc-card { min-block-size: 100dvh; }
+  }
+}
+
+/* Opt in only after measuring a fully visible resting card. Pages without JS,
+   zoomed views and views with taller content retain normal document scrolling. */
+html:has(.poc-card[data-viewport-fit]) {
+  overflow: hidden;
+  overscroll-behavior: none;
+}
+
+.poc-card__surface[data-reveal-settled],
+.poc-card__surface[data-reveal-settled] .poc-card__bezel::after {
+  animation: none;
+}

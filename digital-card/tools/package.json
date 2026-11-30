@@ -1,0 +1,6 @@
+{
+  "name": "poc-card-qa",
+  "private": true,
+  "scripts": { "test": "node browser-qa.cjs" },
+  "devDependencies": { "playwright": "1.62.1", "axe-core": "4.13.0" }
+}

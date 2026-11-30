@@ -1,0 +1,54 @@
+.poc-email-sheet__options {
+  display: grid;
+  gap: 8px;
+  margin: 12px 0 4px;
+}
+
+.poc-email-sheet a.poc-email-sheet__option {
+  display: grid;
+  grid-template-columns: 22px minmax(0, 1fr) 15px;
+  align-items: center;
+  gap: 10px;
+  min-height: 48px;
+  padding: 8px 12px;
+  border: 1px solid #bba581;
+  border-radius: 10px;
+  background: linear-gradient(143deg, #fff9ee, #efe4d1);
+  box-shadow: inset 0 1px #fffdf6, 0 1px 2px #4939222a;
+  color: #392b1d;
+  font: 700 1.04rem / 1.2 var(--serif);
+}
+
+.poc-email-sheet a.poc-email-sheet__option:active { box-shadow: inset 0 1px 2px #69492d55; }
+.poc-email-sheet__option svg { width: 20px; height: 20px; color: #805523; }
+.poc-email-sheet__option svg:last-child { width: 14px; height: 14px; }
+
+.poc-email-sheet button.poc-email-sheet__copy {
+  display: inline-flex;
+  min-height: 44px;
+  align-items: center;
+  gap: 8px;
+  margin: 0 0 0 -7px;
+  padding: 5px 7px;
+  border: 0;
+  border-radius: 5px;
+  background: transparent;
+  color: #674918;
+  cursor: pointer;
+  font: 600 .85rem / 1.3 Arial, sans-serif;
+}
+
+.poc-email-sheet__copy svg { width: 17px; height: 17px; }
+.poc-email-sheet__status {
+  min-height: 2.5em;
+  margin: 0;
+  color: #674918;
+  font: .85rem / 1.3 Arial, sans-serif;
+}
+
+.poc-card .poc-card__website:disabled { cursor: default; }
+.poc-card .poc-card__website:disabled > .poc-card__face {
+  transform: none;
+  filter: none;
+  box-shadow: inset 0 1px #fffdf6, inset 0 -1px 2px #856c493c;
+}
