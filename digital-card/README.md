@@ -2,7 +2,7 @@
 
 The permanent printed QR points to [plumbersoncallcorp.com/card/antonio](https://plumbersoncallcorp.com/card/antonio). Keep the domain and `/card/antonio` route when updating this card or launching the main website.
 
-The approved card is a standalone Next.js application. Its Vercel project is `poc-digital-card` under the BLACKSTONE team (`blackstone17`). The separate website project can continue its own release process. The approved runtime file checksums are in [the source manifest](docs/approved-runtime-sha256.json).
+The approved card is a standalone Next.js application. Its Vercel project is `poc-digital-card` under the BLACKSTONE team (`blackstone17`), running the Next.js preset on Node 24. The approved runtime file checksums are in [the source manifest](docs/approved-runtime-sha256.json). The production adapter serves the original font bytes and declared ranges locally to remove build-time requests to Google Fonts. Card routes, styles, data and artwork are identical to the approved checkpoint.
 
 ## Updating the card
 
@@ -18,7 +18,7 @@ vercel link --yes --project poc-digital-card --scope blackstone17
 vercel deploy --prod --yes --scope blackstone17
 ```
 
-GitHub holds the release source and the annotated `poc-digital-card-v1.0.0` checkpoint. The Vercel deployment is explicitly promoted by the operator. To roll back, promote the last verified card deployment in Vercel or redeploy the approved tag. Keep the official domain on the card project during rollback.
+GitHub holds the release source, the approved checkpoint `poc-digital-card-v1.0.0`, and the production source at `poc-digital-card-v1.0.1`. The operator deploys explicitly to Vercel. To roll back, promote the last verified card deployment in Vercel or redeploy its production tag. Keep the official domain on the card project during rollback.
 
 ## DNS and recurring verification
 
